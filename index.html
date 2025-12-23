@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Restaurant</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #8b0000;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #600000;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1555992336-03a23c4a5f6b') no-repeat center/cover;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 1px 1px 4px black;
+    }
+    .hero h1 {
+      font-size: 40px;
+    }
+    .section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .menu-item {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px solid #ddd;
+      padding: 10px 0;
+    }
+    .contact {
+      background: #eee;
+      padding: 30px;
+      text-align: center;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Restaurant</h1>
+    <p>Delicious Food, Fresh Taste</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="hero" id="home">
+    <h1>Welcome to Our Restaurant</h1>
+  </div>
+
+  <div class="section" id="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-item">
+      <span>Chicken Biryani</span>
+      <span>AED 20</span>
+    </div>
+    <div class="menu-item">
+      <span>Beef Burger</span>
+      <span>AED 15</span>
+    </div>
+    <div class="menu-item">
+      <span>Pizza</span>
+      <span>AED 25</span>
+    </div>
+  </div>
+
+  <div class="section" id="about">
+    <h2>About Us</h2>
+    <p>
+      We are a family restaurant serving fresh and tasty food. Our mission is to give you the best quality and service.
+    </p>
+  </div>
+
+  <div class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Location: Your City</p>
+    <p>📞 Phone: 050-0000000</p>
+    <p>⏰ Open: 10 AM – 11 PM</p>
+  </div>
+
+  <footer>
+    <p>© 2025 My Restaurant. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
